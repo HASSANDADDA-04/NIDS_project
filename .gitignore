@@ -1,0 +1,45 @@
+# Dossier de validation locale (données synthétiques de test)
+_validation/
+# Jeu d'essai synthétique
+data/sample/*
+
+# Données : le dataset brut n'est jamais versionné
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/stream_input/*
+!data/stream_input/.gitkeep
+data/stream_archive/*
+!data/stream_archive/.gitkeep
+data/stream_output/*
+!data/stream_output/.gitkeep
+data/replay_tmp/*
+
+# Artefacts de modèle et checkpoints
+models/*
+!models/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+
+# Secrets et configuration locale
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

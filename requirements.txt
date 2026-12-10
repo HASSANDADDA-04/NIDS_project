@@ -1,0 +1,12 @@
+# Dépendances du projet NIDS.
+#
+# PySpark est fourni par ton environnement Spark/Conda existant.
+# Cette liste ne contient que les bibliothèques « client » (driver / poste de travail).
+# Adapter les versions à ton environnement si besoin.
+
+python-dotenv>=1.0.0
+psycopg2-binary>=2.9.9
+streamlit>=1.36.0
+pandas>=2.0.0
+pyarrow>=15.0.0
+pytest>=8.0.0

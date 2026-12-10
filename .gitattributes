@@ -1,0 +1,9 @@
+# Normalisation des fins de ligne : le dépôt reste en LF même si les postes
+# sont sous Windows (évite les diffs de tout le fichier à chaque commit).
+* text=auto eol=lf
+
+# Fichiers binaires
+*.png binary
+*.jpg binary
+*.parquet binary
+*.zip binary
